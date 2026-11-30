@@ -86,6 +86,7 @@ Thanks for all the great contributors on GitHub!🔥⚡🔥
 - [**MetaMath: Bootstrap Your Own Mathematical Questions for Large Language Models**](https://arxiv.org/abs/2309.12284) *Longhui Yu, Weisen Jiang, Han Shi, Jincheng Yu, Zhengying Liu, Yu Zhang, James T. Kwok, Zhenguo Li, Adrian Weller, Weiyang Liu.* ICLR 2024.
 - [**Augmenting Math Word Problems via Iterative Question Composing**](https://arxiv.org/abs/2401.09003) *Haoxiong Liu, Yifan Zhang, Yifan Luo, Andrew Chi-Chih Yao.* DPFM@ICLR 2024.
 - [**Distilling LLMs' Decomposition Abilities into Compact Language Models**](https://arxiv.org/abs/2402.01812) *Denis Tarasov, Kumar Shridhar.* AutoRL@ICML 2024.
+- [**Adversarial Math Word Problem Generation**](https://aclanthology.org/2024.findings-emnlp.292/) *Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra.* Findings of EMNLP 2024.
 
 ### 3.2. Code Generation
 - [**DyCodeEval: Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination**](https://arxiv.org/pdf/2503.04149) *Simin Chen, Pranav Pusarla, Baishakhi Ray.* ICML 2025.
